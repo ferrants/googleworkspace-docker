@@ -7,7 +7,7 @@ A prebuilt image is published to GHCR and rebuilt weekly to pick up new releases
 ## Quick Start (prebuilt image)
 
 ```bash
-docker run --rm -it -v gws-config:/root/.config/gws ghcr.io/mattferrante/googleworkspace-docker:latest --help
+docker run --rm -it -v gws-config:/root/.config/gws ghcr.io/ferrants/googleworkspace-docker:latest --help
 ```
 
 Or with Docker Compose:
@@ -36,7 +36,7 @@ The first build compiles Rust from source and takes several minutes.
 Add to your `~/.bashrc` or `~/.zshrc`:
 
 ```bash
-alias gws='docker run --rm -it -v gws-config:/root/.config/gws ghcr.io/mattferrante/googleworkspace-docker:latest'
+alias gws='docker run --rm -it -v gws-config:/root/.config/gws ghcr.io/ferrants/googleworkspace-docker:latest'
 ```
 
 Then use `gws` as if it were installed natively:

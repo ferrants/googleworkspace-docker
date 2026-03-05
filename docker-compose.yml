@@ -1,6 +1,6 @@
 services:
   gws:
-    image: ghcr.io/mattferrante/googleworkspace-docker:latest
+    image: ghcr.io/ferrants/googleworkspace-docker:latest
     build: .
     volumes:
       - gws-config:/root/.config/gws
