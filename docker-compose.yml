@@ -1,0 +1,11 @@
+services:
+  gws:
+    image: ghcr.io/mattferrante/googleworkspace-docker:latest
+    build: .
+    volumes:
+      - gws-config:/root/.config/gws
+    stdin_open: true
+    tty: true
+
+volumes:
+  gws-config:
